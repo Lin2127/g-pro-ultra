@@ -1,0 +1,9 @@
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\window-vibrancy/a204807d54207f7d\out\window_vibrancy-a204807d54207f7d.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\macos\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\windows.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\window-vibrancy/a204807d54207f7d\out\libwindow_vibrancy-a204807d54207f7d.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\macos\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\windows.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\window-vibrancy/a204807d54207f7d\out\libwindow_vibrancy-a204807d54207f7d.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\macos\mod.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\windows.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\macos\mod.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\window-vibrancy-0.8.1\src\windows.rs:

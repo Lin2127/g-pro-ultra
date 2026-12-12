@@ -1,0 +1,11 @@
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\phf/7db4b9cb93b7453f\out\phf-7db4b9cb93b7453f.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\phf/7db4b9cb93b7453f\out\libphf-7db4b9cb93b7453f.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\phf/7db4b9cb93b7453f\out\libphf-7db4b9cb93b7453f.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\map.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_map.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\ordered_set.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\phf-0.14.0\src\set.rs:

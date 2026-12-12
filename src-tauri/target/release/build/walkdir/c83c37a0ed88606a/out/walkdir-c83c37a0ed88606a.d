@@ -1,0 +1,10 @@
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\walkdir/c83c37a0ed88606a\out\walkdir-c83c37a0ed88606a.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\dent.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\util.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\walkdir/c83c37a0ed88606a\out\libwalkdir-c83c37a0ed88606a.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\dent.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\util.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\walkdir/c83c37a0ed88606a\out\libwalkdir-c83c37a0ed88606a.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\dent.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\error.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\util.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\dent.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\error.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\walkdir-2.5.1\src\util.rs:

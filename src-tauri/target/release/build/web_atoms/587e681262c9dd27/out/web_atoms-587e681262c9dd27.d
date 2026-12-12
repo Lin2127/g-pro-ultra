@@ -1,0 +1,11 @@
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/587e681262c9dd27\out\web_atoms-587e681262c9dd27.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web_atoms-0.3.0\lib.rs C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/named_entities.rs C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/generated.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/587e681262c9dd27\out\libweb_atoms-587e681262c9dd27.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web_atoms-0.3.0\lib.rs C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/named_entities.rs C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/generated.rs
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/587e681262c9dd27\out\libweb_atoms-587e681262c9dd27.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web_atoms-0.3.0\lib.rs C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/named_entities.rs C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/generated.rs
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\web_atoms-0.3.0\lib.rs:
+C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/named_entities.rs:
+C:\Users\Admin\Music\GEMINI\ PRO\ PAGO\ (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\web_atoms/b21df4ac8f510b42\out/generated.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\Admin\\Music\\GEMINI PRO PAGO (DISK)\\g-pro-ultra-multiplataforma-v26\\src-tauri\\target\\release\\build\\web_atoms/b21df4ac8f510b42\\out

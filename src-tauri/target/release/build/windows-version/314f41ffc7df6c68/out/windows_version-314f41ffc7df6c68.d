@@ -1,0 +1,9 @@
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\windows-version/314f41ffc7df6c68\out\windows_version-314f41ffc7df6c68.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\bindings.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\../readme.md
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\windows-version/314f41ffc7df6c68\out\libwindows_version-314f41ffc7df6c68.rlib: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\bindings.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\../readme.md
+
+C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\windows-version/314f41ffc7df6c68\out\libwindows_version-314f41ffc7df6c68.rmeta: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\bindings.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\../readme.md
+
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\lib.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\bindings.rs:
+C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows-version-0.1.7\src\../readme.md:

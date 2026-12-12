@@ -1,0 +1,107 @@
+name: Compilação Multiplataforma (Windows, macOS e Linux)
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Ativar cache do Rust
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Instalar Tauri CLI
+        run: cargo install tauri-cli --version "^2" --locked
+
+      - name: Compilar Windows (.exe e .msi)
+        run: cargo tauri build
+
+      - name: Publicar instaladores Windows
+        uses: actions/upload-artifact@v4
+        with:
+          name: G-Pro-Ultra-Windows
+          path: |
+            src-tauri/target/release/bundle/nsis/*.exe
+            src-tauri/target/release/bundle/msi/*.msi
+
+  build-linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar dependências do sistema (WebKitGTK)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf
+
+      - name: Instalar Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Ativar cache do Rust
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Instalar Tauri CLI
+        run: cargo install tauri-cli --version "^2" --locked
+
+      - name: Compilar Linux (.AppImage e .deb)
+        run: cargo tauri build
+
+      - name: Publicar pacotes Linux
+        uses: actions/upload-artifact@v4
+        with:
+          name: G-Pro-Ultra-Linux
+          path: |
+            src-tauri/target/release/bundle/appimage/*.AppImage
+            src-tauri/target/release/bundle/deb/*.deb
+
+  build-macos:
+    runs-on: macos-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Instalar Rust
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Ativar cache do Rust
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Instalar Tauri CLI
+        run: cargo install tauri-cli --version "^2" --locked
+
+      - name: Compilar macOS (.dmg com fallback automático)
+        env:
+          CI: true
+        run: |
+          mkdir -p dist-macos
+          if cargo tauri build --bundles dmg; then
+            cp src-tauri/target/release/bundle/dmg/*.dmg dist-macos/
+          else
+            echo "Fallback acionado: gerando .app e empacotando .dmg sem AppleScript..."
+            cargo tauri build --bundles app
+            APP_PATH=$(find src-tauri/target/release/bundle/macos -maxdepth 1 -name "*.app" | head -n 1)
+            APP_NAME=$(basename "$APP_PATH" .app)
+            hdiutil create -volname "$APP_NAME" -srcfolder "$APP_PATH" -ov -format UDZO "dist-macos/${APP_NAME}.dmg"
+            ditto -c -k --sequesterRsrc --keepParent "$APP_PATH" "dist-macos/${APP_NAME}-macOS.zip"
+          fi
+
+      - name: Publicar instalador macOS
+        uses: actions/upload-artifact@v4
+        with:
+          name: G-Pro-Ultra-macOS
+          path: dist-macos/*
