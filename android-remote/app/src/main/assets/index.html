@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>G Pro • Ultra Remote</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: #070a10; color: #e2e8f0; min-height: 100vh; padding: 14px; display: flex; flex-direction: column; gap: 12px; }
+    .header { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; background: #101521; border: 1px solid rgba(255,255,255,0.08); border-radius: 14px; }
+    .brand { font-size: 17px; font-weight: 800; letter-spacing: 0.6px; }
+    .status-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 11.5px; padding: 5px 10px; border-radius: 999px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.09); }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: #f59e0b; }
+    .dot.ok { background: #10b981; box-shadow: 0 0 8px #10b981; }
+    .dot.err { background: #ef4444; box-shadow: 0 0 8px #ef4444; }
+    .connect-bar { display: flex; gap: 8px; }
+    .connect-bar input { flex: 1; background: #0c101a; border: 1px solid #26314a; color: #f8fafc; border-radius: 10px; padding: 10px 12px; font-size: 13px; }
+    .connect-bar button { background: linear-gradient(135deg, #2563eb, #0284c7); color: #fff; border: none; border-radius: 10px; padding: 0 14px; font-weight: 700; font-size: 12.5px; min-width: 96px; }
+    .hint-line { font-size: 11px; color: #94a3b8; min-height: 15px; padding: 0 2px; }
+    .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .card { background: linear-gradient(180deg, #151b28 0%, #0d111a 100%); border: 1px solid rgba(255,255,255,0.1); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+    .cover { height: 108px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 10px; background: radial-gradient(circle at 50% 25%, rgba(0,229,255,0.18), rgba(10,14,22,0.96)); }
+    .cover.ultra { background: radial-gradient(circle at 50% 25%, rgba(155,114,203,0.26), rgba(10,14,22,0.96)); }
+    @keyframes geminiMirror { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+    @keyframes stopSweep { 0% { transform: translateX(-140%) skewX(-22deg); } 100% { transform: translateX(240%) skewX(-22deg); } }
+    .cover-title { font-size: 18px; font-weight: 800; letter-spacing: 0.8px; background: linear-gradient(115deg, #4285f4 0%, #1ba1e3 18%, #9b72cb 36%, #ffffff 48%, #d96570 60%, #9b72cb 78%, #4285f4 100%); background-size: 280% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: geminiMirror 4.2s ease-in-out infinite; }
+    .card-body { padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+    .folder-info { font-size: 10.5px; color: #94a3b8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: center; }
+    .btn-plan { position: relative; overflow: hidden; width: 100%; padding: 11px 8px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22); background: linear-gradient(180deg, rgba(0,229,255,0.24), rgba(0,140,190,0.18)); color: #f0fdff; font-size: 13px; font-weight: 700; }
+    .btn-plan.stopping { background: linear-gradient(180deg, rgba(220,38,38,0.42), rgba(127,29,29,0.42)); border-color: rgba(248,113,113,0.85); }
+    .btn-plan.stopping::before { content: ''; position: absolute; top: 0; left: 0; width: 45%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.32), transparent); animation: stopSweep 2.2s infinite; }
+    .stop-sq { font-size: 16px; color: #fecaca; text-shadow: 0 0 10px rgba(239,68,68,0.95); }
+    .btn-plan:disabled { opacity: 0.45; }
+    .term-box { flex: 1; min-height: 210px; background: #05070c; border: 1px solid #1e293b; border-radius: 14px; display: flex; flex-direction: column; overflow: hidden; }
+    .term-head { padding: 8px 12px; background: #0f1420; border-bottom: 1px solid #1e293b; font-size: 11.5px; font-weight: 700; color: #94a3b8; display: flex; justify-content: space-between; }
+    .term-out { flex: 1; padding: 10px; font-family: Consolas, monospace; font-size: 11px; line-height: 1.45; color: #d1fae5; overflow-y: auto; white-space: pre-wrap; word-break: break-word; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <div class="brand">G Pro • Ultra <span style="color:#38bdf8;font-size:11px;">REMOTE</span></div>
+    <div class="status-pill"><span id="connDot" class="dot"></span><span id="connText">Desconectado</span></div>
+  </div>
+
+  <div class="connect-bar">
+    <input id="pcAddr" type="text" placeholder="Ex: 192.168.100.2:17890" />
+    <button id="btnConnect" onclick="saveAndConnect()">Conectar</button>
+  </div>
+  <div id="hintLine" class="hint-line">Informe o IP do PC na porta 17890 (mesma rede Wi-Fi).</div>
+
+  <div class="cards">
+    <div class="card">
+      <div class="cover"><span class="cover-title">GEMINI PRO</span></div>
+      <div class="card-body">
+        <div id="proFolder" class="folder-info">Pasta no PC: —</div>
+        <button id="btnPro" class="btn-plan" onclick="handlePlan('pro')">Ativar o Pro</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="cover ultra"><span class="cover-title">GEMINI ULTRA</span></div>
+      <div class="card-body">
+        <div id="ultraFolder" class="folder-info">Pasta no PC: —</div>
+        <button id="btnUltra" class="btn-plan" onclick="handlePlan('ultra')">Ativar o Ultra</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="term-box">
+    <div class="term-head">
+      <span>Terminal em Tempo Real (PC)</span>
+      <span id="runState">Pronto</span>
+    </div>
+    <div id="termOut" class="term-out">Digite o IP do PC exibido no G Pro • Ultra (porta 17890) e toque em Conectar.</div>
+  </div>
+
+  <script>
+    var baseUrl = localStorage.getItem('gpro_pc_url') || '192.168.100.2:17890';
+    var isRunning = false;
+    var activePlan = '';
+    document.getElementById('pcAddr').value = baseUrl;
+
+    function normalizeUrl(raw) {
+      raw = (raw || '').trim().replace(/\/+$/, '');
+      if (!raw) return '';
+      if (!/^https?:\/\//i.test(raw)) raw = 'http://' + raw;
+      if (!/:\d+$/.test(raw.replace(/^https?:\/\//i, ''))) raw = raw + ':17890';
+      return raw;
+    }
+
+    function setHint(msg, isError) {
+      var h = document.getElementById('hintLine');
+      h.textContent = msg;
+      h.style.color = isError ? '#f87171' : '#94a3b8';
+    }
+
+    function fetchWithTimeout(url, opts, ms) {
+      var controller = typeof AbortController !== 'undefined' ? new AbortController() : null;
+      var timer = null;
+      var fetchOpts = Object.assign({}, opts || {});
+      if (controller) {
+        fetchOpts.signal = controller.signal;
+        timer = setTimeout(function() { controller.abort(); }, ms || 2500);
+      }
+      return fetch(url, fetchOpts).finally(function() {
+        if (timer) clearTimeout(timer);
+      });
+    }
+
+    function saveAndConnect() {
+      var rawVal = document.getElementById('pcAddr').value.trim();
+      var url = normalizeUrl(rawVal);
+      if (!url) {
+        setHint('Digite um IP válido, ex: 192.168.100.2:17890', true);
+        return;
+      }
+      baseUrl = rawVal;
+      localStorage.setItem('gpro_pc_url', baseUrl);
+      var btn = document.getElementById('btnConnect');
+      btn.textContent = 'Testando...';
+      document.getElementById('connDot').className = 'dot';
+      document.getElementById('connText').textContent = 'Conectando...';
+      setHint('A testar ' + url + '/api/status ...', false);
+
+      fetchWithTimeout(url + '/api/status', { cache: 'no-store' }, 2500)
+        .then(function(r) {
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .then(function(d) {
+          applyStatusPayload(d);
+          setHint('Ligação confirmada com ' + url, false);
+        })
+        .catch(function(err) {
+          document.getElementById('connDot').className = 'dot err';
+          document.getElementById('connText').textContent = 'Sem resposta';
+          setHint('Falha em ' + url + ' (' + (err && err.message ? err.message : 'timeout/rede') + '). Verifique o app no PC e a porta 17890.', true);
+        })
+        .finally(function() {
+          btn.textContent = 'Conectar';
+        });
+    }
+
+    function applyStatusPayload(d) {
+      document.getElementById('connDot').className = 'dot ok';
+      document.getElementById('connText').textContent = 'Conectado (' + (d.pc_ip || 'PC') + ')';
+      isRunning = !!d.running;
+      activePlan = d.active_plan || '';
+      document.getElementById('runState').textContent = isRunning ? ('Executando ' + activePlan.toUpperCase()) : 'Pronto';
+      document.getElementById('proFolder').textContent = d.pro_folder ? ('Pasta: ' + d.pro_folder.split(/[\\/]/).pop()) : 'Selecione a pasta no PC';
+      document.getElementById('ultraFolder').textContent = d.ultra_folder ? ('Pasta: ' + d.ultra_folder.split(/[\\/]/).pop()) : 'Selecione a pasta no PC';
+      if (Array.isArray(d.logs) && d.logs.length > 0) {
+        var out = document.getElementById('termOut');
+        out.textContent = d.logs.join('\n');
+        out.scrollTop = out.scrollHeight;
+      }
+      updateButtons();
+    }
+
+    function updateButtons() {
+      var bP = document.getElementById('btnPro');
+      var bU = document.getElementById('btnUltra');
+      if (isRunning) {
+        if (activePlan === 'ultra') {
+          bU.disabled = false; bU.classList.add('stopping'); bU.innerHTML = '<span class="stop-sq">■</span>';
+          bP.disabled = true; bP.classList.remove('stopping'); bP.textContent = 'Ativar o Pro';
+        } else {
+          bP.disabled = false; bP.classList.add('stopping'); bP.innerHTML = '<span class="stop-sq">■</span>';
+          bU.disabled = true; bU.classList.remove('stopping'); bU.textContent = 'Ativar o Ultra';
+        }
+      } else {
+        bP.disabled = false; bP.classList.remove('stopping'); bP.textContent = 'Ativar o Pro';
+        bU.disabled = false; bU.classList.remove('stopping'); bU.textContent = 'Ativar o Ultra';
+      }
+    }
+
+    function handlePlan(plan) {
+      var url = normalizeUrl(baseUrl);
+      if (!url) return;
+      if (isRunning && activePlan === plan) {
+        fetchWithTimeout(url + '/api/stop', { method: 'POST' }, 3000).then(pollStatus).catch(function(){});
+        return;
+      }
+      fetchWithTimeout(url + '/api/activate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ plan: plan })
+      }, 3000)
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if (!d.ok && d.message) setHint(d.message, true);
+        pollStatus();
+      })
+      .catch(function(){ setHint('Não foi possível conectar ao PC em ' + url, true); });
+    }
+
+    function pollStatus() {
+      var url = normalizeUrl(baseUrl);
+      if (!url) return;
+      fetchWithTimeout(url + '/api/status', { cache: 'no-store' }, 2000)
+        .then(function(r){
+          if (!r.ok) throw new Error('HTTP ' + r.status);
+          return r.json();
+        })
+        .then(applyStatusPayload)
+        .catch(function(){
+          document.getElementById('connDot').className = 'dot err';
+          document.getElementById('connText').textContent = 'Offline';
+        });
+    }
+
+    setInterval(pollStatus, 1500);
+    pollStatus();
+  </script>
+</body>
+</html>

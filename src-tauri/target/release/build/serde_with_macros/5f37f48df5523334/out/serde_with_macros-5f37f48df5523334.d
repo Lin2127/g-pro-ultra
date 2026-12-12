@@ -1,8 +1,0 @@
-C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\serde_with_macros/5f37f48df5523334\out\serde_with_macros-5f37f48df5523334.d: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\apply.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\lazy_bool.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\utils.rs
-
-C:\Users\Admin\Music\GEMINI PRO PAGO (DISK)\g-pro-ultra-multiplataforma-v26\src-tauri\target\release\build\serde_with_macros/5f37f48df5523334\out\serde_with_macros-5f37f48df5523334.dll: C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\lib.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\apply.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\lazy_bool.rs C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\utils.rs
-
-C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\lib.rs:
-C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\apply.rs:
-C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\lazy_bool.rs:
-C:\Users\Admin\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde_with_macros-3.25.0\src\utils.rs:

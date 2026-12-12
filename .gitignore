@@ -1,0 +1,3 @@
+android-remote/.gradle/
+android-remote/app/build/
+*.log
